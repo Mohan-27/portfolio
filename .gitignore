@@ -1,0 +1,29 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Database backups
+*.dump
+*.sql
+*.backup
+
+# Node
+node_modules/
+dist/
+
+# Uploaded files
+server/uploads/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
